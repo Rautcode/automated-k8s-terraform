@@ -1,0 +1,72 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfplan
+terraform.tfvars
+!terraform.tfvars.example
+
+# AWS credentials
+.aws/
+aws-credentials.json
+
+# Azure credentials
+.azure/
+*.pfx
+
+# GCP credentials
+gcp-credentials.json
+service-account-key.json
+
+# Kubernetes files
+kubeconfig*
+*.kubeconfig
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+
+# Backup files
+*.bak
+*.backup
+
+# Sensitive files
+secrets/
+*.pem
+*.key
+*.crt
+
+# Local development
+.env
+.env.local
+
+# Terraform crash files
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Include override files you do wish to add to version control using negated pattern
+# !example_override.tf
+
+# Include tfplan files to ignore the plan output of command: terraform plan -out=tfplan
+# example: *tfplan*
